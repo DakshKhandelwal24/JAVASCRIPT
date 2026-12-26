@@ -173,3 +173,193 @@
 // let result = [...numbers, 100, 200];
 // console.log(result);
 
+
+
+// Question 42
+
+// const numbers = [12, 25, 8, 40, 15, 30];
+// const a = numbers.pop()
+// console.log("Last=",a)
+// const [...others]=numbers;
+// console.log(others)
+
+// pop return kar ta and list se bhi nikal detA H 
+// remove return nhi kar ta h
+
+
+// Question 8
+
+// num=0
+// if(num==0){
+//     console.log("zero")   
+// }else{
+//     console.log("non zero")
+// }
+
+
+// Question 30
+
+// temp = 32
+// if (temp>=35){
+//     console.log("Hot")
+// }else if(temp>=25 && temp<35){
+//     console.log('warm')
+// }else{
+//     console.log(Cool)
+// }
+
+
+// Question 48
+
+// n = 45
+// if(n%5==0 && n%9==0){
+//     console.log("Divisible")
+// }else{
+//     console.log("Not divisible")
+// }
+
+
+// Question 50
+
+// let month = 11;
+
+// switch (month) {
+//     case 1:
+//         console.log("January");
+//         break;
+
+//     case 2:
+//         console.log("February");
+//         break;
+
+//     case 3:
+//         console.log("March");
+//         break;
+
+//     case 4:
+//         console.log("April");
+//         break;
+
+//     case 5:
+//         console.log("May");
+//         break;
+
+//     case 6:
+//         console.log("June");
+//         break;
+
+//     case 7:
+//         console.log("July");
+//         break;
+
+//     case 8:
+//         console.log("August");
+//         break;
+
+//     case 9:
+//         console.log("September");
+//         break;
+
+//     case 10:
+//         console.log("October");
+//         break;
+
+//     case 11:
+//         console.log("November");
+//         break;
+
+//     case 12:
+//         console.log("December");
+//         break;
+
+//     default:
+//         console.log("Invalid month");
+// }
+
+
+
+
+// question 13
+
+
+// for (let i = 10; i >= 1; i--) {
+//     if (i % 3 === 0) {
+//         continue;
+//     }
+//     console.log(i);
+// }
+
+
+//  Question 20
+
+// let i = 1
+// while(i<=4){
+//     console.log(i**3)
+//     i++
+// }
+
+
+// Question 35
+
+
+// let i = 5;
+
+// do {
+//     console.log(i);
+//     i = i + 5;
+// } while (i <= 20);
+
+
+
+// Question 46
+
+
+// for (let i = 1; i <= 3; i++) {
+//     let row = "";
+
+//     for (let j = 1; j <= i; j++) {
+//         row += "* ";
+//     }
+
+//     console.log(row);
+// }
+
+
+// Question 9
+
+
+// let count = 0
+// let a = setInterval(() => {
+//     console.log("processing...")
+
+//     count++
+
+//     if (count==4){
+//         clearInterval(a)
+//     }
+// },1000)
+
+
+
+// qUESTION 18
+
+
+// console.log(x);
+// var x = 10;
+// console.log(x);
+
+// output = phala undefined kyoki value hi nhi batai thi
+// uska baaad value = 10 
+
+
+
+// Question 43
+
+// function demo() {
+//   console.log(typeof value);
+//   let value = 100;
+// }
+// demo();
+
+
+// output = error type of phala puch lia baad m value batai
